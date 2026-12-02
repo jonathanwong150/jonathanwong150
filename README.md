@@ -1,17 +1,17 @@
 <h1 align="center">Hey 👋, I'm Jonathan Wong</h1>
-<h3 align="center">Passionately Curious || Studying CS + Business @ USC</h3>
+<h3 align="center">Passionately Curious</h3>
 
-- 💻 Software Engineer Intern @ **Atlassian**
+- 💻 Software Engineer II @ **Atlassian**
 
 - 📈 Product Manager + Software Engineer @ **HackSC**
 
-- 🚒 Volunteer Software Developer @ **Los Angeles County Fire Department**
+- 🚒 Software Developer @ **Los Angeles County Fire Department**
 
 - 🧑🏻‍💻 Software Engineer + Data Analyst Intern @ **Pearson**
 
-- 📫 How to reach me **jzwong@usc.edu**
+- 📫 How to reach me **jonathanwong150@gmail.com**
 
-- 📄 Take a look at my Resume! [Link Here](https://drive.google.com/file/d/1CXIwUIprPlkHY2EvJoLbs5QB_cEJmLvD/view?usp=sharing)
+- 📄 Take a look at my Resume! [Link Here]([https://drive.google.com/file/d/1CXIwUIprPlkHY2EvJoLbs5QB_cEJmLvD/view?usp=sharing](https://drive.google.com/file/d/18RlzZoqapDLM4xoFA4OgmesAj-0PuHb_/view?usp=sharing))
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
