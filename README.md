@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **jonathanwong150@gmail.com**
 
-- 📄 Take a look at my Resume! [Link Here]([https://drive.google.com/file/d/1CXIwUIprPlkHY2EvJoLbs5QB_cEJmLvD/view?usp=sharing](https://drive.google.com/file/d/18RlzZoqapDLM4xoFA4OgmesAj-0PuHb_/view?usp=sharing))
+- 📄 Take a look at my Resume! [Link Here](https://drive.google.com/file/d/18RlzZoqapDLM4xoFA4OgmesAj-0PuHb_/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
